@@ -1,0 +1,23 @@
+{
+  "name": "cypress-e2e-testing-suite",
+  "version": "1.0.0",
+  "description": "Cypress end-to-end testing suite with Page Object base, fixtures, and custom commands.",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:navigation": "cypress run --spec \"cypress/e2e/navigation/**\"",
+    "cy:run:forms": "cypress run --spec \"cypress/e2e/forms/**\"",
+    "cy:run:auth": "cypress run --spec \"cypress/e2e/auth/**\"",
+    "cy:run:ui": "cypress run --spec \"cypress/e2e/ui/**\"",
+    "cy:run:headed": "cypress run --headed",
+    "cy:run:chrome": "cypress run --browser chrome"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.13.0"
+  }
+}

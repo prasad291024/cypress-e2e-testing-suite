@@ -1,0 +1,34 @@
+{
+  "users": {
+    "standard": { "username": "standard_user", "password": "secret_sauce" },
+    "locked": { "username": "locked_out_user", "password": "secret_sauce" },
+    "problem": { "username": "problem_user", "password": "secret_sauce" },
+    "performance": { "username": "performance_glitch_user", "password": "secret_sauce" },
+    "invalid": { "username": "invalid_user", "password": "wrong_password" }
+  },
+  "urls": {
+    "home": "/",
+    "login": "/",
+    "inventory": "/inventory.html",
+    "cart": "/cart.html",
+    "checkout1": "/checkout-step-one.html",
+    "checkout2": "/checkout-step-two.html",
+    "complete": "/checkout-complete.html"
+  },
+  "products": {
+    "first": "Sauce Labs Backpack",
+    "second": "Sauce Labs Bike Light",
+    "third": "Sauce Labs Bolt T-Shirt"
+  },
+  "checkout": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "postalCode": "12345"
+  },
+  "sorting": {
+    "az": "Name (A to Z)",
+    "za": "Name (Z to A)",
+    "lowhigh": "Price (low to high)",
+    "highlow": "Price (high to low)"
+  }
+}
